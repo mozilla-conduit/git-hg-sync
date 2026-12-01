@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.5.0"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -21,8 +21,8 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pip",
-    "pip-tools>=7.6.2",
-    "pytest>=8.3.4",
+    "pip-tools>=7.7.0",
+    "pytest>=9.2.0",
     "pytest-cov",
     "pytest-mock",
     "pytest-ruff",
