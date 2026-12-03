@@ -438,6 +438,8 @@ def test_sync_process_intermediate_fetch(
                     "git",
                     "-c",
                     "cinnabar.graft=true",
+                    "-c",
+                    "cinnabar.clonebundle=",
                     "cinnabar",
                     "fetch",
                     f"hg::{hg_destination}",
