@@ -91,6 +91,10 @@ class RepoSynchronizer:
                             "git",
                             "-c",
                             "cinnabar.graft=true",
+                            # With a clonebundle, the intermediate is not able to
+                            # control which changesets it fetches precisely enough.
+                            "-c",
+                            "cinnabar.clonebundle=",
                             "cinnabar",
                             "fetch",
                             remote,

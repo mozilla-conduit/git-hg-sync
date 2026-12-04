@@ -77,6 +77,8 @@ def test_cli_fetchrepo(
                     "git",
                     "-c",
                     "cinnabar.graft=true",
+                    "-c",
+                    "cinnabar.clonebundle=",
                     "cinnabar",
                     "fetch",
                     f"hg::{test_config.branch_mappings[0].destination_url}",
